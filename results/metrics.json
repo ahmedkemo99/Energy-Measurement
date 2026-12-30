@@ -1,0 +1,24 @@
+{
+  "dataset": "UCI Individual Household Electric Power Consumption",
+  "hourly_readings": 34211,
+  "split": "chronological 80/20",
+  "models": {
+    "persistence": {
+      "mae_kw": 0.3949,
+      "rmse_kw": 0.6009,
+      "r2": 0.3393
+    },
+    "random_forest": {
+      "mae_kw": 0.3262,
+      "rmse_kw": 0.4777,
+      "r2": 0.5825
+    },
+    "xgboost": {
+      "mae_kw": 0.329,
+      "rmse_kw": 0.4759,
+      "r2": 0.5856
+    }
+  },
+  "shipped_model": "xgboost",
+  "mae_improvement_vs_persistence_pct": 16.7
+}
